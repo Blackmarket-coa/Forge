@@ -1,5 +1,7 @@
 # Forge Post-Fork Implementation Plan
 
+> **Current product-map direction (2026-11-27):** [SOFTWARE_MAP.md](SOFTWARE_MAP.md) records Forge's BMC technical/creative scope, Projects/Create/Connect/Host/Publish, per-app hubs and contextual return links, and Blackmask privacy/organization handoffs. The dated post-fork phases below remain a historical record; the new target map is not a claim that migrations or releases have shipped.
+
 This repository is the Forge desktop app: a Tauri v2 (Rust) backend in `src-tauri/`
 and a React + TypeScript frontend in `web/`. The upstream Tilt Go codebase has been
 removed; this document is retained as a **historical record** of the fork/rebuild

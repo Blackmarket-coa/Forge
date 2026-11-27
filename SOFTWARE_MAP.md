@@ -1,0 +1,93 @@
+# Forge software map: BMC technical and creative workspace
+
+**Updated:** November 27, 2026  
+**Status:** Target product/ownership map. New surfaces, migrations and integrations below remain proposed; this documentation does not prove source implementation or production deployment. The [post-fork plan](FORGE_IMPLEMENTATION_PLAN.md) preserves historical implementation evidence.
+
+## 1. Ownership map
+
+| Product | Everyday experience and authoritative domain | Forge contribution |
+| --- | --- | --- |
+| FBM | Commerce, products/inventory, orders, checkout, sellers, entitlements and payouts | Website creation/connection, component/embed composition, domains, deployments and technical connector setup |
+| Blackout | Social publishing, audiences, communities, Coalition, Coliseum and live participation; Matrix services | Self-host setup, federation/hosting operations, stream-source/simulcast/Owncast setup, embeds and advanced creator artifact authoring |
+| Blackmask | Private conversations, Spaces, separately locked Vault, identities, personal/organization privacy, shared records and everyday access/recovery decisions | Protection preset/secure-record template authoring, organization deployment profiles, integration setup, host security, backup jobs and technical diagnostics |
+| Blackstar | Eligible transport operations and their domain authority | Scoped project/integration/operational tooling only where explicitly supported |
+| Forge | Building, customization, integration authoring, infrastructure operations, packaging and technical publishing | Reuse existing project/configuration/build/artifact/extension foundations; no duplicate commerce, chat, map or vault backend |
+
+Advanced interfaces and orchestration move into Forge; authoritative backends stay with their domain owner. Support the intended self-hosted Fedora/Docker production architecture. A deployed site/community continues to operate when Forge closes. Do not require a cloud migration.
+
+## 2. Destination and capability map
+
+| Target destination | General capabilities | Blackmask/privacy/security responsibilities |
+| --- | --- | --- |
+| Projects | Connected sites/apps, communities, streams, environments and current project status | Reference authorized organization deployments and privacy profiles; show context, status source and return path |
+| Create | Guided websites, themes, visual assets, overlays, widgets, templates, community/game packs and compatible extensions | Author versioned privacy presets, secure-record templates and organization policy templates; use sample schemas/data rather than decrypted records |
+| Connect | Commerce components, embeds, services, APIs, webhooks and automations | Author narrowly scoped integrations with permission/data-flow previews and revocation; do not turn private content into default AI/tool input |
+| Host | Domains/TLS, deployment, federation, media services, updates, backups/restores, logs and diagnostics | Configure owned-server WAF/rate limits, log minimization, secret references, backups and eligible host monitoring; no covert user-device agents |
+| Publish | Website deployment, app/installers, enhancement packages, compatibility and release verification | Validate privacy-pack permissions/platform support and actual artifacts/SBOM/signing; follow canonical FBM publishing/entitlement authority |
+
+These are stable proposed destinations, not claims that five full new screens already exist. Preserve the existing framework adapters, workspaces, configuration editing, process execution, artifacts/history, release-readiness and extension packaging where verified. Source presence is not a released binary or a working remote deployment service.
+
+## 3. Surfaces in all supported apps
+
+FBM, Blackout and Blackmask each expose a persistent **Forge** entry near Settings and Privacy. It opens an app-native launcher/status hub with relevant projects/tools and an all-tools link, not a duplicate technical editor. Contextual rows reach the specific tool where task context exists.
+
+| App context | Keep everyday controls here | Technical action |
+| --- | --- | --- |
+| FBM My Website / connected site | Open website, inspect supported result/status and run commerce | Create/Edit/Connect website in Forge |
+| FBM seller/team security | Review current commerce permissions and explicitly open Blackmask protection | Configure an authorized technical integration/deployment in Forge |
+| Blackout go-live / stream sharing | Choose prepared destination, go live/end live and share a supported result | Configure stream routing, hosting or embed in Forge |
+| Blackout appearance/community/Privacy | Apply installed enhancements, normal community/privacy controls and Blackmask handoff | Author enhancement/preset or manage authorized hosting in Forge |
+| Blackmask Protection & privacy | Apply supported preset, review permissions/status, revoke supported grants and make incident/recovery decisions | Create/edit advanced preset, configure integration or authorized server diagnostics in Forge |
+| Blackmask Vault / Space / organization | Unlock/use supported records; manage normal guests, access reviews and sharing | Create a reusable record/template or deployment profile in Forge without exporting actual secrets |
+| Project status in any supported app | Inspect authorized state and open/use result | Resume relevant build, release, backup, restore or diagnostics tool in Forge |
+
+Use contextual Back to FBM/Blackout/Blackmask and refresh originating status after a confirmed outcome. An unavailable Forge install/service must preserve intent and explain the supported next step; do not invent web/phone editors before they exist.
+
+Maintain a proposed shared capability directory with stable ID, title, source apps, required role, contextual entries, launch destination, runtime/platform support, status source and return behavior. Every supported source app must have at least a hub entry or direct link; public discovery must not disclose private resource names.
+
+## 4. New Blackmask workflow handoff map
+
+The [36-workflow plan](https://github.com/Blackmarket-coa/blackmask/blob/main/docs/black-mask/individual-and-organization-security-plan.md) and [Blackmask software map](https://github.com/Blackmarket-coa/blackmask/blob/main/docs/black-mask/software-map.md) own everyday behavior.
+
+| Blackmask workflow family | Remains in Blackmask | Advanced Forge scope |
+| --- | --- | --- |
+| Protection profiles / BM-P31 | Preview/apply/reset supported settings and understand actual state | Versioned authoring, compatibility checks, policy-profile packaging |
+| Shared records, guests, onboarding/offboarding / BM-P07–BM-P11 | Membership, grants, access review, leave/revoke decisions and actual outcomes | Deployment schema/connector authoring; never administer personal content by assumption |
+| Local sharing, intake and project rooms / BM-P14–BM-P18 | Select/redact/review/share and operate authorized workspaces | Build/test supported integrations and templates without real private content |
+| Credential/tool permissions / BM-P08, BM-P24 | Authorize selected access and review/revoke it | Scoped connector configuration and references to operator secrets |
+| Incident response / BM-P26 | Initiate authorized response steps and see per-service success/pending/failure | Execute only scoped operations on selected owned infrastructure; reviewed diagnostics |
+| Recovery/backup / BM-P27–BM-P28 | Choose recipients/key custody, export and understand recovery | Configure server backup targets/jobs and test restores without receiving end-user plaintext/keys |
+| Device/physical privacy / BM-P25, BM-P34 | Deliberate companion handoff and accurate platform-specific status | Optional native/build integration work, not blanket phone surveillance |
+
+Blackmask retains Personal versus authorized Space/organization scope and the six Protection & privacy sections. No new primary tab, personal-vault access for administrators, duplicate messenger or secret-bearing Forge project is introduced.
+
+## 5. Data and authority contract
+
+Use explicit delegated, scoped service access. Owning a store does not grant community hosting, organization recovery or vault decryption. Linking an ecosystem account is not permission to correlate pseudonymous activity.
+
+Handoff URLs carry selected resource identifiers and an authenticated short-lived reference, never raw bearer tokens, stream keys, deployment credentials, decrypted Vault records or message bodies. Source/destination services recheck current membership and operation authority. Forge project files, logs, previews and marketplace bundles must not contain user secrets.
+
+A preset is data with an explicit compatible schema; it cannot execute arbitrary hidden code or silently weaken personal settings. Review effective changes before application. Distinguish organization policy from personal preference, and capability support from a saved setting.
+
+Operator secrets/backup credentials are not end-user vault or Matrix keys. The host/backend owns actual deployment state; Forge shows evidence rather than converting a successful job request into a false live/secure badge.
+
+## 6. OSS and engineering placement
+
+The [136-repository privacy/security catalogue](https://github.com/Blackmarket-coa/blackout/blob/develop/docs/product/BLACKOUT_PRIVACY_SECURITY_OSS_CATALOG.md) supplies optional app, companion, server and CI candidates, with archived/restricted holds and licensing scope.
+
+Server-side Anubis/ALTCHA/WAF/host defenses, SOPS/OpenBao operations, restic/Borg jobs, redacted telemetry and release tools belong in authorized engineering/Forge configuration. User-facing protections, recipient review and recovery remain in Blackmask or the consuming app. No blanket challenge over Matrix sync/federation and no server plaintext scan of encrypted chats/vaults.
+
+OSS screening is not integration, certification, release evidence or authorization to install/run tools against user devices or production. Favor existing components and one solution per real gap. Core privacy/recovery/accessibility remains usable without Forge or purchases.
+
+## 7. Delivery map and acceptance
+
+| Stage | Required result |
+| --- | --- |
+| Capability/surface directory | Each supported Forge capability has a source-app entry, role/runtime gate, status source and return path |
+| Contextual handoff | Correct tool and authorized resource; signed-out/denied/unavailable states retain intent; no secrets in URLs/logs |
+| Privacy profile/template slice | Author with samples, validate/package, preview/apply in Blackmask, confirm actual scoped state and return |
+| Host protection/backup slice | Configure selected owned service, collect health evidence and test an isolated restore; no private key leakage |
+| Release slice | Verify actual artifact permissions/compatibility/signature and consume through the canonical marketplace/service |
+| Interface migration | Remove duplicate advanced interface only after parity, redirects and complete source-to-Forge-to-source checks pass |
+
+The current implementation/release record stays distinct from this map. No marketplace pricing, commission, existing paid gate or production status is changed here.
