@@ -269,3 +269,14 @@ The frontend ships a custom, themeable design system (`web/src/components/ui/`)
 and an application shell with sidebar navigation, onboarding, and toast
 feedback. Backend file writes are atomic and spawned build/dev processes are
 shut down gracefully.
+
+
+## Shared privacy and security documentation
+
+Forge handles advanced protection-profile authoring, technical integrations and authorized infrastructure operations. Everyday protections and private Vault access remain with Blackmask.
+
+- [Blackmask individual and organization security plan](https://github.com/Blackmarket-coa/blackmask/blob/main/docs/black-mask/individual-and-organization-security-plan.md) — 36 proposed workflows, audiences, permissions, recovery and integration boundaries.
+- [Shared privacy and security OSS catalogue](https://github.com/Blackmarket-coa/blackout/blob/develop/docs/product/BLACKOUT_PRIVACY_SECURITY_OSS_CATALOG.md) — evaluated app, companion, server and development-tool candidates, with primary sources, maintenance/license cautions and screening evidence.
+- [Blackmask software map](https://github.com/Blackmarket-coa/blackmask/blob/main/docs/black-mask/software-map.md) — the six Privacy sections, workflow ownership and cross-app handoffs.
+
+These are planning and evaluation references. Feature implementation, dependency adoption and production readiness require their own evidence.
