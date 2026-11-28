@@ -280,3 +280,10 @@ Forge handles advanced protection-profile authoring, technical integrations and 
 - [Blackmask software map](https://github.com/Blackmarket-coa/blackmask/blob/main/docs/black-mask/software-map.md) — the six Privacy sections, workflow ownership and cross-app handoffs.
 
 These are planning and evaluation references. Feature implementation, dependency adoption and production readiness require their own evidence.
+
+## Ecosystem gap register — November 28, 2026
+
+- [BMC ecosystem gaps and app ownership](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md) — all ten gaps, existing foundations, primary/supporting apps, proposed entry points, completion criteria and delivery order.
+- [Forge responsibility map](SOFTWARE_MAP.md#ecosystem-business-and-organization-gaps--november-28-2026) — primary ownership of G10 plus explicit cross-app boundaries.
+
+The register is a planning snapshot. It does not promote partial or proposed capabilities to deployed or verified status.

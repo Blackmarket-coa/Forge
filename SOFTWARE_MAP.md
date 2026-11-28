@@ -91,3 +91,26 @@ OSS screening is not integration, certification, release evidence or authorizati
 | Interface migration | Remove duplicate advanced interface only after parity, redirects and complete source-to-Forge-to-source checks pass |
 
 The current implementation/release record stays distinct from this map. No marketplace pricing, commission, existing paid gate or production status is changed here.
+
+## Ecosystem business and organization gaps — November 28, 2026
+
+The [shared ten-gap register](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md) records source-backed foundations, proposed scope and completion criteria. This section maps Forge's responsibilities; it does not claim the gaps are implemented or verified in production.
+
+**Primary ownership:** [G10](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g10)
+
+| Gap | Capability | Forge responsibility |
+| --- | --- | --- |
+| [G01](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g01) | Complete merchant accounting | Support: configure supported accounting connections, mappings and advanced automation. |
+| [G02](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g02) | Payroll and employee administration | Support: connect/configure supported payroll services; ordinary employer actions stay in FBM. |
+| [G03](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g03) | Customer relationships and support | Support: configure authorized lead, contact and messaging sources plus follow-up automation. |
+| [G04](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g04) | Collaborative office workspace | Support: install/configure eligible office services, domains, connectors and recovery; private everyday use belongs in Blackmask. |
+| [G05](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g05) | Complete retail point of sale | Support: supported POS-device setup and diagnostics; checkout, inventory and payment authority remain in FBM. |
+| [G06](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g06) | Regional payments and reconciliation | Support: scoped provider connections/webhooks and diagnostics; no independent payment custody or new settlement authority. |
+| [G07](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g07) | Country-specific business administration | Support: author/install versioned country packs and connectors; domain apps enforce their own supported scope. |
+| [G08](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g08) | Donor, grant, and nonprofit administration | Support: nonprofit reporting templates and scoped integrations over FBM financial records. |
+| [G09](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g09) | Offline forms and field data collection | Support: advanced form/schema authoring, reusable packs and infrastructure; everyday fieldwork stays in Coalition. |
+| [G10](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g10) | Existing-software migration and external connectors | Primary: migration/import mappings, dry runs, validation, duplicate detection, resumable runs, reconciliation and diagnostics; domain apps retain authoritative records. |
+
+Keep daily tasks in their owning apps while Forge is closed. Recheck delegated permissions, preserve the return path, and keep secrets/private data out of project files, previews and logs.
+
+Retain one-time enhancement ownership, the established applicable 3% coalition sale-fee direction after processing fees, and the intended self-hosted architecture. Keep existing hosted-storage exceptions and transaction-kind policies explicit; this planning update introduces no new fee or subscription. Close a gap only with an end-to-end workflow and recorded country/device/provider/configuration evidence, not a module name or successful connector request.
