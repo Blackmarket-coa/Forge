@@ -91,3 +91,29 @@ OSS screening is not integration, certification, release evidence or authorizati
 | Interface migration | Remove duplicate advanced interface only after parity, redirects and complete source-to-Forge-to-source checks pass |
 
 The current implementation/release record stays distinct from this map. No marketplace pricing, commission, existing paid gate or production status is changed here.
+
+## 8. Live participation authoring and setup map — November 28, 2026
+
+**Status:** Planned cross-app requirements, not implemented live effects or a released Forge editor. The [Blackout live participation map](https://github.com/Blackmarket-coa/blackout/blob/14d2db501197f93130cd24a4cf3797739ba902bc/docs/features/BLACKOUT_LIVE_PARTICIPATION_FEATURE_MAP.md) owns LIVE-01 through LIVE-13 and their source/integration status.
+
+| Forge destination | Applicable live capabilities | Forge work | Remains in Blackout or FBM |
+| --- | --- | --- | --- |
+| Projects | LIVE-01, LIVE-12, LIVE-13 | Authorized stream/project, saved configuration version, compatibility and runtime status references | Blackout owns actual sessions, presence, panel state and replay context |
+| Create | LIVE-04–LIVE-08, LIVE-11 | Reusable overlay, alert, perk-board appearance and badge assets; sample-data preview | Hosts choose permitted runtime actions in Blackout; assets cannot create moderation or payment authority |
+| Connect | LIVE-05, LIVE-06, LIVE-08 | Scoped event adapters, approved embed origins and mapping to declared effect types; integration dry run | FBM owns captured/refunded payment records; Blackout validates and executes session effects |
+| Host | LIVE-01, LIVE-04, LIVE-12, LIVE-13 | Stream source, prepared simulcast destinations, media services, transport diagnostics and supported recording configuration | Ordinary Go live/End, device choices, chat and live moderation remain native Blackout actions |
+| Publish | LIVE-06, LIVE-11, LIVE-13 | Versioned templates/assets, permission declarations, compatible host slots, preview and package tests | FBM owns listing, checkout, entitlement and delivery; Blackout applies compatible installed assets |
+
+### Authoring versus operating a live
+
+Timed turns, speak-next queues, opt-in temporary drop/revive seats, goal counters, watch missions, community joining and contributor recognition remain Blackout workflows. Forge may author a compatible configuration or visual template, but is not the live-session control plane. Closing Forge must not stop an event or prevent its host from moderating it. Generic gift/points primitives do not establish complete perk execution.
+
+Place Configure streaming in Forge under Blackout Go live/Stream settings and Customize in Forge under Creator tools/Perks appearance. Preserve the permanent **Forge — Build, customize & host** entry beside Settings and Privacy. Carry the authorized project, intended tool and return destination; recheck access and retain intent through missing-install, sign-in or unsupported-device states.
+
+### Template and event boundary
+
+A live template declares its version, supported layout/slots, assets, required capabilities and configurable options. The Blackout backend retains effect definitions, eligibility, thresholds, limits/cooldowns, host override and action history. An overlay script or arbitrary webhook payload cannot grant a mic, revive a banned member, count a payment or execute an administrative action.
+
+Keep synthetic audience/payment data in previews. Pass references rather than stream keys, bearer tokens, private research, audience identity histories or decrypted Vault content. Signed/validated packaging establishes package integrity, not permission to buy votes, contribution standing or evidence credibility.
+
+Acceptance: author/preview a supported overlay or Perks appearance with samples; publish through the existing FBM path; install into an authorized test room; verify display and allowed event handling; test denied capabilities, expired/revoked grants, replayed events and return navigation. Verify live and recorded modes separately. Runtime policy and settlement tests remain with Blackout and FBM.
