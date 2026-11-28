@@ -1,5 +1,7 @@
 # Forge
 
+> **Expanded product direction (November 27, 2026):** Forge is BMC's technical and creative workspace for building, customization, integrations, self-hosting operations and publishing. See the [software map](SOFTWARE_MAP.md), [complete product map and forty-feature backlog](PRODUCT_MAP.md), and [competitor research](docs/COMPETITOR_FEATURE_REVIEW.md). These plans extend the implemented foundation described below; they are not a claim that every editor, remote operation or release flow is shipped.
+
 Forge turns websites into desktop, mobile, and web apps — and helps you build
 and share them — without writing any code.
 
@@ -68,10 +70,12 @@ into the Blackout host. The pipeline (the shared contract is
    verifies signatures against FBM's published keys and renders the declared
    surfaces (home cards, pinned nav, panels).
 
-Per the ecosystem's consolidation decisions, there is one registry (FBM's
-catalog) and one host (Blackout); Black Mask stays a persona/credential
-manager — the vault-item and privacy-tool templates are how that space is
-served, through the shared registry.
+FBM remains the shared registry and commerce authority; Blackout remains the
+communication/community host. Blackmask's current plan includes private Chats,
+Spaces, a separately locked Vault and the consolidated privacy/security
+experience. Forge authors compatible presets/templates and advanced technical
+setup through scoped APIs. See the [software map](SOFTWARE_MAP.md) for the
+current ownership and handoff boundaries.
 
 ## Current status
 
@@ -269,6 +273,8 @@ The frontend ships a custom, themeable design system (`web/src/components/ui/`)
 and an application shell with sidebar navigation, onboarding, and toast
 feedback. Backend file writes are atomic and spawned build/dev processes are
 shut down gracefully.
+
+
 
 
 ## Shared privacy and security documentation
