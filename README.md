@@ -287,3 +287,7 @@ These are planning and evaluation references. Feature implementation, dependency
 - [Forge responsibility map](SOFTWARE_MAP.md#ecosystem-business-and-organization-gaps--november-28-2026) — primary ownership of G10 plus explicit cross-app boundaries.
 
 The register is a planning snapshot. It does not promote partial or proposed capabilities to deployed or verified status.
+
+## Coliseum research and creator integration — November 29, 2026
+
+See [the technical integration companion](docs/COLISEUM_RESEARCH_AND_CREATOR_INTEGRATION.md) for official-source adapter setup, authorized stream routing, recorded artifacts, templates, product packaging and security boundaries. Blackout retains everyday research and participation; Forge handles advanced technical configuration.
