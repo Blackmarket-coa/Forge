@@ -1,5 +1,7 @@
 # Forge
 
+> **Expanded product direction (November 27, 2026):** Forge is BMC's technical and creative workspace for building, customization, integrations, self-hosting operations and publishing. See the [software map](SOFTWARE_MAP.md), [complete product map and forty-feature backlog](PRODUCT_MAP.md), and [competitor research](docs/COMPETITOR_FEATURE_REVIEW.md). These plans extend the implemented foundation described below; they are not a claim that every editor, remote operation or release flow is shipped.
+
 Forge turns websites into desktop, mobile, and web apps — and helps you build
 and share them — without writing any code.
 
@@ -68,10 +70,12 @@ into the Blackout host. The pipeline (the shared contract is
    verifies signatures against FBM's published keys and renders the declared
    surfaces (home cards, pinned nav, panels).
 
-Per the ecosystem's consolidation decisions, there is one registry (FBM's
-catalog) and one host (Blackout); Black Mask stays a persona/credential
-manager — the vault-item and privacy-tool templates are how that space is
-served, through the shared registry.
+FBM remains the shared registry and commerce authority; Blackout remains the
+communication/community host. Blackmask's current plan includes private Chats,
+Spaces, a separately locked Vault and the consolidated privacy/security
+experience. Forge authors compatible presets/templates and advanced technical
+setup through scoped APIs. See the [software map](SOFTWARE_MAP.md) for the
+current ownership and handoff boundaries.
 
 ## Current status
 
@@ -271,6 +275,8 @@ feedback. Backend file writes are atomic and spawned build/dev processes are
 shut down gracefully.
 
 
+
+
 ## Shared privacy and security documentation
 
 Forge handles advanced protection-profile authoring, technical integrations and authorized infrastructure operations. Everyday protections and private Vault access remain with Blackmask.
@@ -280,3 +286,14 @@ Forge handles advanced protection-profile authoring, technical integrations and 
 - [Blackmask software map](https://github.com/Blackmarket-coa/blackmask/blob/main/docs/black-mask/software-map.md) — the six Privacy sections, workflow ownership and cross-app handoffs.
 
 These are planning and evaluation references. Feature implementation, dependency adoption and production readiness require their own evidence.
+
+## Ecosystem gap register — November 28, 2026
+
+- [BMC ecosystem gaps and app ownership](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md) — all ten gaps, existing foundations, primary/supporting apps, proposed entry points, completion criteria and delivery order.
+- [Forge responsibility map](SOFTWARE_MAP.md#ecosystem-business-and-organization-gaps--november-28-2026) — primary ownership of G10 plus explicit cross-app boundaries.
+
+The register is a planning snapshot. It does not promote partial or proposed capabilities to deployed or verified status.
+
+## Coliseum research and creator integration — November 29, 2026
+
+See [the technical integration companion](docs/COLISEUM_RESEARCH_AND_CREATOR_INTEGRATION.md) for official-source adapter setup, authorized stream routing, recorded artifacts, templates, product packaging and security boundaries. Blackout retains everyday research and participation; Forge handles advanced technical configuration.

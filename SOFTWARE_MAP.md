@@ -117,3 +117,52 @@ A live template declares its version, supported layout/slots, assets, required c
 Keep synthetic audience/payment data in previews. Pass references rather than stream keys, bearer tokens, private research, audience identity histories or decrypted Vault content. Signed/validated packaging establishes package integrity, not permission to buy votes, contribution standing or evidence credibility.
 
 Acceptance: author/preview a supported overlay or Perks appearance with samples; publish through the existing FBM path; install into an authorized test room; verify display and allowed event handling; test denied capabilities, expired/revoked grants, replayed events and return navigation. Verify live and recorded modes separately. Runtime policy and settlement tests remain with Blackout and FBM.
+## 8. Full Forge session consolidation and competitor backlog
+
+The [product map](PRODUCT_MAP.md) now records the expanded technical/creative scope, all five framework paths and current limitations, migration sources, domain contracts, app surfaces, release blockers, creator journeys, and the complete forty-item research backlog. The [competitor review](docs/COMPETITOR_FEATURE_REVIEW.md) retains official sources and per-feature placement.
+
+| Research family | Feature IDs | Mapped capability |
+| --- | --- | --- |
+| WordPress Studio / WordPress / WooCommerce | WP1–WP4 | Blueprints, previews, import/export and contextual Open in Forge links |
+| Shopify developer platform | SH1–SH4 | Host slots, sample stores, versioned extensions and private/public distribution |
+| Coolify | CO1–CO4 | Deployment profiles, isolated previews, operations and recoverable releases |
+| Cloudron | CL1–CL4 | Curated service catalog, pre-update backups, clone/migrate and explainable group access |
+| Webflow | WF1–WF4 | Visual components, brand/language kits, reviewer comments and staged publishing |
+| Replit | RE1–RE4 | Licensed remixing, durable drafts/checkpoints, visual history and one project workspace |
+| Roblox Studio / Creator Store | RB1–RB4 | Versioned packs, creative roles, host/device tests and assets inside the editor |
+| ToDesktop | TD1–TD4 | Native app settings, install/deep links, release center and update rehearsal |
+| Streamlabs | SL1–SL4 | Broadcast kits, destination profiles, clean recordings and replay-to-product workflows |
+| n8n | N81–N84 | Visual recipes, reusable sub-recipes, mock inputs and controlled execution retry |
+
+These are included in the planning map, not claimed implemented. Reuse shared components instead of building forty independent systems. Existing privacy/security and 36-workflow mappings above remain intact.
+
+Start with owner-scoped durable drafts and the authenticated app → Forge → app handoff. Then verify authored bytes through upload/package/sign/listing/checkout/entitlement/install using a real theme or declarative widget. Follow with a small blueprint gallery, schema-driven visual editors and previews; then supported hosting/recovery, media integrations, app releases and advanced recipes.
+
+Current limitations remain explicit: the recipe form saves one step and the parallel flag still runs sequentially; iOS generation hands off to external tooling; the readiness matrix is not store submission; first release/licensing/update delivery requires real validation. Blackout's ordinary listing metadata call is not the signed artifact delivery path. No production behavior, pricing or backend ownership changes through this map.
+
+## Ecosystem business and organization gaps — November 28, 2026
+
+The [shared ten-gap register](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md) records source-backed foundations, proposed scope and completion criteria. This section maps Forge's responsibilities; it does not claim the gaps are implemented or verified in production.
+
+**Primary ownership:** [G10](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g10)
+
+| Gap | Capability | Forge responsibility |
+| --- | --- | --- |
+| [G01](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g01) | Complete merchant accounting | Support: configure supported accounting connections, mappings and advanced automation. |
+| [G02](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g02) | Payroll and employee administration | Support: connect/configure supported payroll services; ordinary employer actions stay in FBM. |
+| [G03](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g03) | Customer relationships and support | Support: configure authorized lead, contact and messaging sources plus follow-up automation. |
+| [G04](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g04) | Collaborative office workspace | Support: install/configure eligible office services, domains, connectors and recovery; private everyday use belongs in Blackmask. |
+| [G05](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g05) | Complete retail point of sale | Support: supported POS-device setup and diagnostics; checkout, inventory and payment authority remain in FBM. |
+| [G06](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g06) | Regional payments and reconciliation | Support: scoped provider connections/webhooks and diagnostics; no independent payment custody or new settlement authority. |
+| [G07](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g07) | Country-specific business administration | Support: author/install versioned country packs and connectors; domain apps enforce their own supported scope. |
+| [G08](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g08) | Donor, grant, and nonprofit administration | Support: nonprofit reporting templates and scoped integrations over FBM financial records. |
+| [G09](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g09) | Offline forms and field data collection | Support: advanced form/schema authoring, reusable packs and infrastructure; everyday fieldwork stays in Coalition. |
+| [G10](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md#g10) | Existing-software migration and external connectors | Primary: migration/import mappings, dry runs, validation, duplicate detection, resumable runs, reconciliation and diagnostics; domain apps retain authoritative records. |
+
+Keep daily tasks in their owning apps while Forge is closed. Recheck delegated permissions, preserve the return path, and keep secrets/private data out of project files, previews and logs.
+
+Retain one-time enhancement ownership, the established applicable 3% coalition sale-fee direction after processing fees, and the intended self-hosted architecture. Keep existing hosted-storage exceptions and transaction-kind policies explicit; this planning update introduces no new fee or subscription. Close a gap only with an end-to-end workflow and recorded country/device/provider/configuration evidence, not a module name or successful connector request.
+
+## Coliseum research, source intake and creator work — November 29, 2026
+
+[Integration companion](docs/COLISEUM_RESEARCH_AND_CREATOR_INTEGRATION.md) maps source-adapter configuration, technical stream routing, recorded artifacts, overlays/perk templates, native product packaging and authorized security tooling to Forge. [Blackout strategy](https://github.com/Blackmarket-coa/blackout/blob/develop/docs/coliseum/STRATEGY_AND_TOPIC_CATALOG.md) owns the learning/participation experience; [creator-income research](https://github.com/Blackmarket-coa/blackout/blob/develop/docs/research/LIVESTREAM_CREATOR_INCOME_AND_RECORDED_VIDEO.md) supplies pilot hypotheses. Keep normal topic watching, research review, publishing, moderation, access/recovery and commerce in their authoritative apps. No private content, purchased influence or duplicate backend authority is introduced.
