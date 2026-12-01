@@ -92,6 +92,29 @@ OSS screening is not integration, certification, release evidence or authorizati
 
 The current implementation/release record stays distinct from this map. No marketplace pricing, commission, existing paid gate or production status is changed here.
 
+## 8. Full Forge session consolidation and competitor backlog
+
+The [product map](PRODUCT_MAP.md) now records the expanded technical/creative scope, all five framework paths and current limitations, migration sources, domain contracts, app surfaces, release blockers, creator journeys, and the complete forty-item research backlog. The [competitor review](docs/COMPETITOR_FEATURE_REVIEW.md) retains official sources and per-feature placement.
+
+| Research family | Feature IDs | Mapped capability |
+| --- | --- | --- |
+| WordPress Studio / WordPress / WooCommerce | WP1–WP4 | Blueprints, previews, import/export and contextual Open in Forge links |
+| Shopify developer platform | SH1–SH4 | Host slots, sample stores, versioned extensions and private/public distribution |
+| Coolify | CO1–CO4 | Deployment profiles, isolated previews, operations and recoverable releases |
+| Cloudron | CL1–CL4 | Curated service catalog, pre-update backups, clone/migrate and explainable group access |
+| Webflow | WF1–WF4 | Visual components, brand/language kits, reviewer comments and staged publishing |
+| Replit | RE1–RE4 | Licensed remixing, durable drafts/checkpoints, visual history and one project workspace |
+| Roblox Studio / Creator Store | RB1–RB4 | Versioned packs, creative roles, host/device tests and assets inside the editor |
+| ToDesktop | TD1–TD4 | Native app settings, install/deep links, release center and update rehearsal |
+| Streamlabs | SL1–SL4 | Broadcast kits, destination profiles, clean recordings and replay-to-product workflows |
+| n8n | N81–N84 | Visual recipes, reusable sub-recipes, mock inputs and controlled execution retry |
+
+These are included in the planning map, not claimed implemented. Reuse shared components instead of building forty independent systems. Existing privacy/security and 36-workflow mappings above remain intact.
+
+Start with owner-scoped durable drafts and the authenticated app → Forge → app handoff. Then verify authored bytes through upload/package/sign/listing/checkout/entitlement/install using a real theme or declarative widget. Follow with a small blueprint gallery, schema-driven visual editors and previews; then supported hosting/recovery, media integrations, app releases and advanced recipes.
+
+Current limitations remain explicit: the recipe form saves one step and the parallel flag still runs sequentially; iOS generation hands off to external tooling; the readiness matrix is not store submission; first release/licensing/update delivery requires real validation. Blackout's ordinary listing metadata call is not the signed artifact delivery path. No production behavior, pricing or backend ownership changes through this map.
+
 ## Ecosystem business and organization gaps — November 28, 2026
 
 The [shared ten-gap register](BMC_ECOSYSTEM_GAPS_AND_APP_OWNERSHIP.md) records source-backed foundations, proposed scope and completion criteria. This section maps Forge's responsibilities; it does not claim the gaps are implemented or verified in production.
