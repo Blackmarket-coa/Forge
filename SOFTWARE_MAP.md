@@ -166,3 +166,26 @@ Retain one-time enhancement ownership, the established applicable 3% coalition s
 ## Coliseum research, source intake and creator work — November 29, 2026
 
 [Integration companion](docs/COLISEUM_RESEARCH_AND_CREATOR_INTEGRATION.md) maps source-adapter configuration, technical stream routing, recorded artifacts, overlays/perk templates, native product packaging and authorized security tooling to Forge. [Blackout strategy](https://github.com/Blackmarket-coa/blackout/blob/develop/docs/coliseum/STRATEGY_AND_TOPIC_CATALOG.md) owns the learning/participation experience; [creator-income research](https://github.com/Blackmarket-coa/blackout/blob/develop/docs/research/LIVESTREAM_CREATOR_INCOME_AND_RECORDED_VIDEO.md) supplies pilot hypotheses. Keep normal topic watching, research review, publishing, moderation, access/recovery and commerce in their authoritative apps. No private content, purchased influence or duplicate backend authority is introduced.
+
+## End-to-end local AI selection, development, and optimization
+
+Planned December 21, 2026. IBIS is the first reference project. Forge provides project setup, comparison, and operator review. A runner on the selected host executes isolated jobs, persists evidence, and keeps approved workloads running after Forge closes. IBIS owns its operational assistant and coding workflows. Keep Blackmask, encrypted channels, private Vault content, and their derivatives outside AI inputs.
+
+| Stage | Operator workflow and deliverable |
+| --- | --- |
+| Define success | Select a role and representative workload. Freeze permitted inputs, baseline, expected behavior, test cases, and acceptance thresholds before comparing candidates. |
+| Inspect and select | Inventory CPU topology, RAM, available disk and supported accelerators. Set resource reservations for existing services. Compare model licenses, immutable revisions, formats, quantizations, runtime compatibility and acquisition sizes. Record reproducible acquisition instructions. |
+| Baseline | Run candidates in isolated environments against identical inputs. Preserve task outputs, runtime settings, correctness results, retries, elapsed time, memory and CPU use. Report failed and incomplete runs. |
+| Develop | Version prompts, approved retrieval sources, tool permissions and worker roles. Progress coding trials from single repairs to dependent changes with repository regression coverage. Keep manual review visible in reported costs. |
+| Optimize | Compare core placement, concurrency, context size, quantization and cold versus resident workers. Rank coding profiles by accepted work per hour and per core-hour under the host budget. Evaluate interactive roles on correctness and response latency. |
+| Qualify and operate | Exercise cancellation, retry exhaustion, interruption, durable resume, upgrade and rollback. Require explicit operator approval for activation. Export the winning profile, evidence, dependencies and previous configuration. Retire unused weights after evaluation and dependency checks. |
+
+Import prior experiments as versioned test definitions, scripts, manifests, configuration profiles and run receipts. Keep source and lineage with each artifact. Label prepared, mock-tested, host-executed and qualified results distinctly. A narrow component pass is evidence for that workload only.
+
+### First delivery and acceptance
+
+- [ ] Import the IBIS Fedora baseline and staged sequential/parallel development trials. Show previous failures and integrated results alongside the new run.
+- [ ] Reproduce a matched comparison under the existing 16-physical-core cap. Verify independent component and integration tests, earlier regressions, elapsed time, retries and resource costs before recommending a profile.
+- [ ] Execute the pending multi-wave trial on the actual host, then qualify failure recovery and representative larger repository work. Keep selection separate from production activation.
+- [ ] Export and reopen a reproducible profile. Verify local service continuity after closing Forge and rehearse rollback in isolation.
+- [ ] Include single-host inspection, baseline, comparison, export and rollback. Candidate one-time enhancements cover scheduled reevaluation, automated parameter sweeps, multi-host comparisons, and organization-specific suites. Offer scoped custom Forge integrations. Set capacity allowances only after measuring operating costs.
